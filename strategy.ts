@@ -75,7 +75,7 @@ export const DEFAULT_PARAMS: Params = {
   medWindowSlots: 75,
   sellWindowSlots: 12,
 
-  minEntryReserveSol: 22,
+  minEntryReserveSol: 16,
   maxEntryReserveSol: 60,
   minAgeSlots: 25,
   maxAgeSlots: 0,
@@ -110,7 +110,7 @@ export const DEFAULT_PARAMS: Params = {
   trailDropPct: 0.20,
   tightTrailArmPct: 0.65,
   tightTrailDropPct: 0.10,
-  maxHoldSlots: 400,
+  maxHoldSlots: 600,
   stagnationSlots: 160,
   stagnationKeepGainPct: 0.12,
   exitMaxSlippageBps: 3500,
